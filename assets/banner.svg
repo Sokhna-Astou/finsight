@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="FinSight">
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#2f2a44}
+.float{animation:f 4s ease-in-out infinite}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:g 3s ease-in-out infinite alternate}
+.draw{stroke-dasharray:320;animation:d 3.5s ease-in-out infinite alternate}
+.pulse{transform-box:fill-box;transform-origin:center;animation:p 1.5s ease-in-out infinite}
+.title{animation:t 1.2s ease-out both}
+@keyframes f{50%{transform:translateY(-12px)}}
+@keyframes g{from{transform:scaleY(.55)}to{transform:scaleY(1)}}
+@keyframes d{from{stroke-dashoffset:320}60%,to{stroke-dashoffset:0}}
+@keyframes p{50%{transform:scale(1.5)}}
+@keyframes t{from{opacity:0;transform:translateX(-30px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8f0dd"/><stop offset="1" stop-color="#d4e8ff"/></linearGradient></defs>
+<rect width="1200" height="260" rx="28" fill="url(#g)"/>
+<circle class="float" style="animation-delay:0.0s" cx="70" cy="45" r="16" fill="#fff" opacity=".55"/><circle class="float" style="animation-delay:0.7s" cx="820" cy="55" r="10" fill="#fff" opacity=".55"/><circle class="float" style="animation-delay:1.4s" cx="760" cy="220" r="22" fill="#fff" opacity=".55"/><circle class="float" style="animation-delay:2.0999999999999996s" cx="1160" cy="215" r="14" fill="#fff" opacity=".55"/><circle class="float" style="animation-delay:2.8s" cx="560" cy="35" r="7" fill="#fff" opacity=".55"/><path class="draw" d="M930 190 L975 150 L1015 170 L1060 105 L1110 70" fill="none" stroke="#2f8f72" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><circle class="pulse" cx="1110" cy="70" r="11" fill="#2f8f72"/>
+<g class="title"><text x="70" y="135" font-size="76" font-weight="800">FinSight</text>
+<text x="74" y="182" font-size="26">La santé financière d'une PME en un coup d'œil</text></g>
+</svg>
