@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="FinSight : La santé financière d'une PME en un coup d'œil">
+<style>text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#2f2a44}
+.fb{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+.orb{animation:o 7s ease-in-out infinite}
+.w1{animation:w 9s linear infinite}.w2{animation:w 14s linear infinite reverse}
+.shift{animation:s 6s ease-in-out infinite alternate}
+.title{animation:in 1s cubic-bezier(.2,1.6,.4,1) both}
+.type{animation:ty 2.4s steps(46) .5s both}
+.cur{animation:bl .8s steps(1) infinite}
+.chip{animation:up .7s ease-out both}
+.card{animation:fl 5s ease-in-out infinite}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:g 1.8s ease-in-out infinite alternate}
+.draw{stroke-dasharray:100;animation:d 4s ease-in-out infinite}
+.pulse{animation:p 1.2s ease-in-out infinite}
+.spin{animation:r 6s linear infinite}
+.drop{animation:dr 4s cubic-bezier(.3,1.5,.5,1) infinite}
+.shine{animation:sh 5s ease-in-out infinite}
+@keyframes o{50%{transform:translate(18px,-30px)}}
+@keyframes w{to{transform:translateX(600px)}}
+@keyframes s{to{opacity:0}}
+@keyframes in{from{opacity:0;transform:translateX(-80px)}}
+@keyframes ty{from{width:0}}
+@keyframes bl{50%{opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+@keyframes fl{50%{transform:translateY(-14px)}}
+@keyframes g{from{transform:scaleY(.35)}}
+@keyframes d{0%{stroke-dashoffset:100}55%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}
+@keyframes p{50%{transform:scale(1.8);opacity:.5}}
+@keyframes r{to{transform:rotate(360deg)}}
+@keyframes dr{0%{opacity:0;transform:translateY(-90px)}20%,85%{transform:none}100%{opacity:0}}
+@keyframes sh{0%,55%{transform:translateX(0)}100%{transform:translateX(1600px)}}
+</style>
+<defs>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8f0dd"/><stop offset="1" stop-color="#d4e8ff"/></linearGradient>
+<linearGradient id="b" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#d4e8ff"/><stop offset="1" stop-color="#c8f0dd"/></linearGradient>
+<linearGradient id="l"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="420" rx="32"/></clipPath>
+<clipPath id="t"><rect class="type" x="70" y="215" width="608" height="44"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1200" height="420" fill="url(#b)"/><rect class="shift" width="1200" height="420" fill="url(#a)"/>
+<circle class="orb" style="animation-delay:-0.0s;animation-duration:6s" cx="60" cy="60" r="26" fill="#fff" opacity=".5"/><circle class="orb" style="animation-delay:-1.3s;animation-duration:8s" cx="260" cy="340" r="14" fill="#fff" opacity=".5"/><circle class="orb" style="animation-delay:-2.6s;animation-duration:10s" cx="480" cy="50" r="10" fill="#fff" opacity=".5"/><circle class="orb" style="animation-delay:-3.9000000000000004s;animation-duration:12s" cx="640" cy="300" r="30" fill="#fff" opacity=".5"/><circle class="orb" style="animation-delay:-5.2s;animation-duration:6s" cx="720" cy="90" r="13" fill="#fff" opacity=".5"/><circle class="orb" style="animation-delay:-6.5s;animation-duration:8s" cx="1170" cy="60" r="20" fill="#fff" opacity=".5"/><circle class="orb" style="animation-delay:-7.800000000000001s;animation-duration:10s" cx="1150" cy="350" r="34" fill="#fff" opacity=".5"/><circle class="orb" style="animation-delay:-9.1s;animation-duration:12s" cx="380" cy="370" r="8" fill="#fff" opacity=".5"/><circle class="orb" style="animation-delay:-10.4s;animation-duration:6s" cx="560" cy="200" r="6" fill="#fff" opacity=".5"/>
+<path class="w1" d="M-1200 360 q150 -45 300 0 t300 0 q150 -45 300 0 t300 0 q150 -45 300 0 t300 0 q150 -45 300 0 t300 0 V420 H-1200Z" fill="#2f8f72" opacity=".16"/><path class="w2" d="M-1200 378 q150 -35 300 0 t300 0 q150 -35 300 0 t300 0 q150 -35 300 0 t300 0 q150 -35 300 0 t300 0 V420 H-1200Z" fill="#2f8f72" opacity=".22"/>
+<g class="card"><rect x="770" y="65" width="370" height="260" rx="24" fill="#fff" opacity=".7"/>
+<circle cx="800" cy="92" r="7" fill="#ff8b8b"/><circle cx="822" cy="92" r="7" fill="#ffd166"/><circle cx="844" cy="92" r="7" fill="#7ddc9f"/>
+<path d="M800 170H1110" stroke="#2f8f72" opacity=".18" stroke-width="2"/><path d="M800 215H1110" stroke="#2f8f72" opacity=".18" stroke-width="2"/><path d="M800 260H1110" stroke="#2f8f72" opacity=".18" stroke-width="2"/><path d="M800 300H1110" stroke="#2f8f72" opacity=".18" stroke-width="2"/><path class="draw" pathLength="100" d="M800 285 C850 280 860 215 910 230 S980 270 1010 205 S1080 180 1105 155" fill="none" stroke="#2f8f72" stroke-width="7" stroke-linecap="round"/><circle class="fb pulse" cx="1105" cy="155" r="10" fill="#2f8f72"/><g transform="translate(-240,18)"><g class="fb spin"><circle cx="1070" cy="140" r="36" fill="none" stroke="#2f8f72" stroke-width="15" opacity=".22"/><circle cx="1070" cy="140" r="36" fill="none" stroke="#2f8f72" stroke-width="15" stroke-dasharray="140 90" stroke-linecap="round"/></g></g></g>
+<g class="title"><text x="66" y="185" font-size="94" font-weight="900">FinSight</text></g>
+<g clip-path="url(#t)"><text x="72" y="246" font-size="27" textLength="592" lengthAdjust="spacingAndGlyphs">La santé financière d'une PME en un coup d'œil</text></g>
+<rect class="cur" x="678" y="220" width="3" height="32" fill="#2f8f72"/>
+<g class="chip" style="animation-delay:1.6s"><rect x="70" y="280" width="73" height="40" rx="20" fill="#fff" opacity=".85"/><text x="106.5" y="307" text-anchor="middle" font-size="19" font-weight="600">PHP</text></g><g class="chip" style="animation-delay:1.8s"><rect x="157" y="280" width="95" height="40" rx="20" fill="#fff" opacity=".85"/><text x="204.5" y="307" text-anchor="middle" font-size="19" font-weight="600">MySQL</text></g><g class="chip" style="animation-delay:2.0s"><rect x="266" y="280" width="150" height="40" rx="20" fill="#fff" opacity=".85"/><text x="341.0" y="307" text-anchor="middle" font-size="19" font-weight="600">JavaScript</text></g><g class="chip" style="animation-delay:2.2s"><rect x="430" y="280" width="128" height="40" rx="20" fill="#fff" opacity=".85"/><text x="494.0" y="307" text-anchor="middle" font-size="19" font-weight="600">Chart.js</text></g>
+<rect class="shine" x="-300" y="-50" width="180" height="520" fill="url(#l)" transform="skewX(-18)"/>
+</g></svg>
